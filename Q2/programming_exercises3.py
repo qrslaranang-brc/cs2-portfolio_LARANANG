@@ -18,3 +18,15 @@ print(supplies)
 
 print("Total Supplies:", len(supplies))
 print()
+# Problem 2: Classroom Attendance Counter
+print("Classroom Attendance Counter")
+attendance = ["Present", "Absent", "Present", "Present", "Absent", "Present"]
+
+for i in range(len(attendance)):
+  print("Student " + str(i + 1) + ": " + attendance[i])
+
+print()
+print("Attendance Summary")
+print("Total Students:", len(attendance))
+print("Present:", attendance.count("Present"))
+print("Absent:", attendance.count("Absent"))
